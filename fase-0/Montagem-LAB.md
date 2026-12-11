@@ -264,7 +264,6 @@ systemctl enable --now qemu-guest-agent
 
 Por fim fiz a snapshot `limpa`.
 
-Importante: as VMs estão em bridge com a rede física. Quando o servidor está na rede da empresa, o Kali fica dentro da rede de produção, então **nada de scan ou teste a partir dele lá**. Ataque só contra as minhas próprias VMs e numa rede isolada.
 
 ## Problemas e soluções
 
