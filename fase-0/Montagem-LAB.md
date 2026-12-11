@@ -315,12 +315,7 @@ Lição: nunca reiniciar a VM ou o servidor enquanto uma snapshot está rodando.
 
 Falta do driver VirtIO SCSI. Resolvido com **Load driver** no CD da `virtio-win.iso`, pasta `vioscsi\2k25\amd64` (detalhes na seção do winsrv-lab).
 
-## Status
 
-Fase 0 concluída: Proxmox instalado e atualizado, rede funcionando em casa e na empresa, e 4 VMs criadas (Debian 13, Rocky Linux 10, Windows Server 2025 e Kali), todas com snapshot `limpa`.
+Fase 0 concluída: Proxmox instalado e atualizado, rede funcionando, e 4 VMs criadas (Debian 13, Rocky Linux 10, Windows Server 2025 e Kali), todas com snapshot `limpa`.
 
-## Próximos passos
 
-- [ ] Labs da LPIC-1 101: arquitetura do sistema, instalação, pacotes, comandos GNU/Linux e sistemas de arquivos
-- [ ] Rede isolada (bridge sem placa física) para os testes com o Kali
-- [ ] Ferramentas de segurança/SOC no lab (logs, SIEM, monitoramento)
