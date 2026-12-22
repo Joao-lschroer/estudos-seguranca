@@ -75,35 +75,7 @@ DNS em `/etc/resolv.conf`:
 nameserver 192.168.1.254
 ```
 
-### Na empresa (DHCP)
 
-Quando levo o servidor para outra rede, troco a bridge para DHCP. Antes faço backup da config de casa:
-
-```bash
-cp /etc/network/interfaces /etc/network/interfaces.casa
-```
-
-Trecho alterado:
-
-```
-auto vmbr0
-iface vmbr0 inet dhcp
-    bridge-ports nic0
-    bridge-stp off
-    bridge-fd 0
-```
-
-```bash
-ifreload -a        # aplica a nova configuração
-ip a show vmbr0    # confere o IP que recebeu
-```
-
-Para voltar para a config de casa:
-
-```bash
-cp /etc/network/interfaces.casa /etc/network/interfaces
-ifreload -a
-```
 
 ## Criação das VMs
 
